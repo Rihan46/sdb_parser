@@ -1,0 +1,2331 @@
+[
+  {
+    "tag_id": "0x7802",
+    "tag_name": "TAG_INDEXES",
+    "data_size": 386,
+    "value": [
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 128,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28679
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 24577
+          },
+          {
+            "tag_id": "0x4016",
+            "tag_name": "TAG_UNKNOWN_0x4016",
+            "data_size": 4,
+            "value": 1
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 108,
+            "value": "4558452e4156414adc04000058452e574156414a74050000452e53574156414a0c060000323359414542494ca406000032334c535342494c54070000442e54524356534d0408000032335941454c53538a0800002e323330303442563a0900003030334e55524256ba090000"
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 74,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28679
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 24587
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 60,
+            "value": "3f3f4d564256534dd8010000435f2a524356534d72020000435f2a524356534dfe0200003f3f31524356534da60300002e3f3f524356534d46040000"
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 14,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28695
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 24577
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 14,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28679
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 16434
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 14,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28679
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 24608
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 14,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28676
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 24577
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 20,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28726
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 24577
+          },
+          {
+            "tag_id": "0x4016",
+            "tag_name": "TAG_UNKNOWN_0x4016",
+            "data_size": 4,
+            "value": 1
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 14,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28726
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 24587
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 14,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28685
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 16405
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7803",
+        "tag_name": "TAG_UNKNOWN_0x7803",
+        "data_size": 20,
+        "value": [
+          {
+            "tag_id": "0x3802",
+            "tag_name": "TAG_UNKNOWN_0x3802",
+            "data_size": 2,
+            "value": 28737
+          },
+          {
+            "tag_id": "0x3803",
+            "tag_name": "TAG_UNKNOWN_0x3803",
+            "data_size": 2,
+            "value": 36874
+          },
+          {
+            "tag_id": "0x4016",
+            "tag_name": "TAG_UNKNOWN_0x4016",
+            "data_size": 4,
+            "value": 1
+          },
+          {
+            "tag_id": "0x9801",
+            "tag_name": "TAG_UNKNOWN_0x9801",
+            "data_size": 0,
+            "value": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tag_id": "0x7001",
+    "tag_name": "TAG_DATABASE",
+    "data_size": 2214,
+    "value": [
+      {
+        "tag_id": "0x5001",
+        "tag_name": "TAG_TIME",
+        "data_size": 8,
+        "value": 132635232000000000
+      },
+      {
+        "tag_id": "0x6022",
+        "tag_name": "TAG_UNKNOWN_0x6022",
+        "data_size": 4,
+        "value": "3.0.0.17"
+      },
+      {
+        "tag_id": "0x6001",
+        "tag_name": "TAG_NAME",
+        "data_size": 4,
+        "value": "Microsoft Windows Program Frameworks and Dependencies Database"
+      },
+      {
+        "tag_id": "0x4021",
+        "tag_name": "TAG_FLAGS",
+        "data_size": 4,
+        "value": 6
+      },
+      {
+        "tag_id": "0x9007",
+        "tag_name": "TAG_DATABASE_ID",
+        "data_size": 16,
+        "value": "{A0A6C95B-882B-4E7A-B0CF-6964F0D1AAB7}"
+      },
+      {
+        "tag_id": "0x4055",
+        "tag_name": "TAG_UNKNOWN_0x4055",
+        "data_size": 4,
+        "value": 0
+      },
+      {
+        "tag_id": "0x7002",
+        "tag_name": "TAG_LIBRARY",
+        "data_size": 0,
+        "value": []
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 148,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "MSVBVM??.DLL"
+          },
+          {
+            "tag_id": "0x600b",
+            "tag_name": "TAG_UNKNOWN_0x600b",
+            "data_size": 4,
+            "value": "MSVBVM??.DLL"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual Basic"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "efb68b02a558a247ba02d1f27fdd73b1"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "41555769b99c6f469ea2e776717134bc"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 26,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              },
+              {
+                "tag_id": "0x5013",
+                "tag_name": "TAG_UNKNOWN_0x5013",
+                "data_size": 8,
+                "value": 1407374883553280
+              },
+              {
+                "tag_id": "0x500d",
+                "tag_name": "TAG_UNKNOWN_0x500d",
+                "data_size": 8,
+                "value": 1970324836974591
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$::VER_M"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 134,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "msvcr*_clr*.dll"
+          },
+          {
+            "tag_id": "0x600b",
+            "tag_name": "TAG_UNKNOWN_0x600b",
+            "data_size": 4,
+            "value": "msvcr*_clr*.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual C++ .Net Runtime"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "27887c700e0fb243ba9b3feedc6db529"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "73f60e1e4bfce44aa8a73b7c0943d84e"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 12,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              },
+              {
+                "tag_id": "0x6009",
+                "tag_name": "TAG_UNKNOWN_0x6009",
+                "data_size": 4,
+                "value": "*Microsoft*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$::VER_MM"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 162,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "msvcr*_clr0400.dll"
+          },
+          {
+            "tag_id": "0x600b",
+            "tag_name": "TAG_UNKNOWN_0x600b",
+            "data_size": 4,
+            "value": "msvcr*_clr0400.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual C++ .Net Runtime"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "c6cd5417b05e6146b122c05a0fdfcff6"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "73f60e1e4bfce44aa8a73b7c0943d84e"
+          },
+          {
+            "tag_id": "0x3001",
+            "tag_name": "TAG_UNKNOWN_0x3001",
+            "data_size": 2,
+            "value": 1
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 12,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              },
+              {
+                "tag_id": "0x6009",
+                "tag_name": "TAG_UNKNOWN_0x6009",
+                "data_size": 4,
+                "value": "*Microsoft*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Name"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "Visual C++ .Net 4.0 Runtime"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$::VER_MM"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 154,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "msvcr1??.dll"
+          },
+          {
+            "tag_id": "0x600b",
+            "tag_name": "TAG_UNKNOWN_0x600b",
+            "data_size": 4,
+            "value": "msvcr1??.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual C++ Runtime"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "581dee0a0de9eb45a79be11cef66d4d5"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "e3127ba7b45dff40a2500edc73f52866"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 32,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              },
+              {
+                "tag_id": "0x6009",
+                "tag_name": "TAG_UNKNOWN_0x6009",
+                "data_size": 4,
+                "value": "*Microsoft*"
+              },
+              {
+                "tag_id": "0x5012",
+                "tag_name": "TAG_UNKNOWN_0x5012",
+                "data_size": 8,
+                "value": 2814749767106560
+              },
+              {
+                "tag_id": "0x5006",
+                "tag_name": "TAG_UNKNOWN_0x5006",
+                "data_size": 8,
+                "value": 5629499534213119
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$::VER_MM"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 144,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "msvcr??.dll"
+          },
+          {
+            "tag_id": "0x600b",
+            "tag_name": "TAG_UNKNOWN_0x600b",
+            "data_size": 4,
+            "value": "msvcr??.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual C++ Runtime"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "ac723d2d0dcf984bb47ce81b72d839ca"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "e3127ba7b45dff40a2500edc73f52866"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 22,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              },
+              {
+                "tag_id": "0x6009",
+                "tag_name": "TAG_UNKNOWN_0x6009",
+                "data_size": 4,
+                "value": "*Microsoft*"
+              },
+              {
+                "tag_id": "0x5006",
+                "tag_name": "TAG_UNKNOWN_0x5006",
+                "data_size": 8,
+                "value": 2814749767106559
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$::VER_MM"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 146,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "java.exe"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Java"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Oracle"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "58e43b17f8633948a80addb1b444db36"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "e9b834070a24b0438739bcf579045bea"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 6,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Publisher"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$COMPANY_NAME$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 146,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "javaw.exe"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Java"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Oracle"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "fe918a2e133dec4da36a87be07981a13"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "e9b834070a24b0438739bcf579045bea"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 6,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Publisher"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$COMPANY_NAME$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 146,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "javaws.exe"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Java"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Oracle"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "6527d6fa0990a744992bac963c82a330"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "e9b834070a24b0438739bcf579045bea"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 6,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Publisher"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$COMPANY_NAME$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 170,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "libeay32.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "OpenSSL"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "OpenSource"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "54e03a38b62ba7448366aa1d94469f7f"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "92be06e7f831dc4eb3061d3d1e0468b9"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 6,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Name"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$FILE_DESCRIPTION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Publisher"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$COMPANY_NAME$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 170,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "libssl32.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "OpenSSL"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "OpenSource"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "efe9b2de64008e4684d874b5fd1d398a"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "92be06e7f831dc4eb3061d3d1e0468b9"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 6,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Name"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$FILE_DESCRIPTION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Publisher"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$COMPANY_NAME$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 128,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "msvcrt.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual C++ Runtime"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "ddbabcd70d7eeb4485bd961acc1547b7"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "e3127ba7b45dff40a2500edc73f52866"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 12,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              },
+              {
+                "tag_id": "0x6009",
+                "tag_name": "TAG_UNKNOWN_0x6009",
+                "data_size": 4,
+                "value": "*Microsoft*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$::VER_MM"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_FILE_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 170,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "ssleay32.dll"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "OpenSSL"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "OpenSource"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "1e31081f736f024fb65a816418fd31e4"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "92be06e7f831dc4eb3061d3d1e0468b9"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 6,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Name"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$FILE_DESCRIPTION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Publisher"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$COMPANY_NAME$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$PRODUCT_VERSION$"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 122,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "VB40032.DLL"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual Basic"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "d0475167387de3488ff6f906de4a096d"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "41555769b99c6f469ea2e776717134bc"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 6,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "4.0"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "$BIN_PRODUCT_VERSION$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag_id": "0x7007",
+        "tag_name": "TAG_EXE",
+        "data_size": 128,
+        "value": [
+          {
+            "tag_id": "0x6001",
+            "tag_name": "TAG_NAME",
+            "data_size": 4,
+            "value": "VBRUN300.DLL"
+          },
+          {
+            "tag_id": "0x6006",
+            "tag_name": "TAG_APP_NAME",
+            "data_size": 4,
+            "value": "Visual Basic"
+          },
+          {
+            "tag_id": "0x6005",
+            "tag_name": "TAG_VENDOR",
+            "data_size": 4,
+            "value": "Microsoft Corporation"
+          },
+          {
+            "tag_id": "0x9004",
+            "tag_name": "TAG_UNKNOWN_0x9004",
+            "data_size": 16,
+            "value": "d11dc904ce6ea744831159fee769bb86"
+          },
+          {
+            "tag_id": "0x9011",
+            "tag_name": "TAG_UNKNOWN_0x9011",
+            "data_size": 16,
+            "value": "41555769b99c6f469ea2e776717134bc"
+          },
+          {
+            "tag_id": "0x7008",
+            "tag_name": "TAG_MATCHING_FILE",
+            "data_size": 12,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "*"
+              },
+              {
+                "tag_id": "0x6020",
+                "tag_name": "TAG_UNKNOWN_0x6020",
+                "data_size": 4,
+                "value": "VBRUN300"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:Version"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "3.0"
+              }
+            ]
+          },
+          {
+            "tag_id": "0x700f",
+            "tag_name": "TAG_LINK",
+            "data_size": 18,
+            "value": [
+              {
+                "tag_id": "0x6001",
+                "tag_name": "TAG_NAME",
+                "data_size": 4,
+                "value": "Frameworks:VersionUsed"
+              },
+              {
+                "tag_id": "0x4018",
+                "tag_name": "TAG_UNKNOWN_0x4018",
+                "data_size": 4,
+                "value": 1
+              },
+              {
+                "tag_id": "0x601e",
+                "tag_name": "TAG_UNKNOWN_0x601e",
+                "data_size": 4,
+                "value": "3.0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tag_id": "0x7801",
+    "tag_name": "TAG_STRINGTABLE",
+    "data_size": 1532,
+    "value": [
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 18,
+        "value": "3.0.0.17"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 126,
+        "value": "Microsoft Windows Program Frameworks and Dependencies Database"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 26,
+        "value": "MSVBVM??.DLL"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 26,
+        "value": "Visual Basic"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 44,
+        "value": "Microsoft Corporation"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 4,
+        "value": "*"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 38,
+        "value": "Frameworks:Version"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 52,
+        "value": "$BIN_FILE_VERSION$::VER_M"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 46,
+        "value": "Frameworks:VersionUsed"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 38,
+        "value": "$BIN_FILE_VERSION$"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 32,
+        "value": "msvcr*_clr*.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 48,
+        "value": "Visual C++ .Net Runtime"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 24,
+        "value": "*Microsoft*"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 54,
+        "value": "$BIN_FILE_VERSION$::VER_MM"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 38,
+        "value": "msvcr*_clr0400.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 32,
+        "value": "Frameworks:Name"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 56,
+        "value": "Visual C++ .Net 4.0 Runtime"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 26,
+        "value": "msvcr1??.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 38,
+        "value": "Visual C++ Runtime"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 24,
+        "value": "msvcr??.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 18,
+        "value": "java.exe"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 10,
+        "value": "Java"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 14,
+        "value": "Oracle"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 44,
+        "value": "$BIN_PRODUCT_VERSION$"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 42,
+        "value": "Frameworks:Publisher"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 30,
+        "value": "$COMPANY_NAME$"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 20,
+        "value": "javaw.exe"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 22,
+        "value": "javaws.exe"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 26,
+        "value": "libeay32.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 16,
+        "value": "OpenSSL"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 22,
+        "value": "OpenSource"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 38,
+        "value": "$FILE_DESCRIPTION$"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 36,
+        "value": "$PRODUCT_VERSION$"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 26,
+        "value": "libssl32.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 22,
+        "value": "msvcrt.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 26,
+        "value": "ssleay32.dll"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 24,
+        "value": "VB40032.DLL"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 8,
+        "value": "4.0"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 26,
+        "value": "VBRUN300.DLL"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 18,
+        "value": "VBRUN300"
+      },
+      {
+        "tag_id": "0x8801",
+        "tag_name": "TAG_STRINGTABLE_ITEM",
+        "data_size": 8,
+        "value": "3.0"
+      }
+    ]
+  }
+]
